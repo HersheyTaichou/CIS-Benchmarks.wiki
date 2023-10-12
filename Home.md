@@ -8,7 +8,9 @@ Feel free to search on the left for a specific benchmark to find the command nee
 
 These articles are also available in the script, as the documentation. You can also find most of this information in PowerShell by running `Get-Help` with the command
 
-```Get-Help Test-CISBenchmark```
+```PowerShell
+Get-Help Test-CISBenchmark
+```
 
 ### File Name: The name of the command
 
