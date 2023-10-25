@@ -1,0 +1,48 @@
+# SYNOPSIS
+
+2.3.4 Devices
+
+## DESCRIPTION
+
+This command will test all the settings defined in section 2.3.4 of the CIS Microsoft Windows Server 2022 Benchmark v2.0.0.
+
+## PARAMETERS
+
+### -Level \<Int32\>
+
+This parameter is used to filter by the benchmark level.
+
+The valid options are:
+
+1 = Level 1 of the benchmark. This is intended to provide a solid baseline for security.
+
+2 = Level 2 of the benchmark. This is intended to provide a higher level of security, at the risk of breaking some functionality. This level requires and includes all the Level 1 benchmarks
+
+Required? 		true
+Position? 		1
+Default value 		0
+Accept pipeline input? 	false
+
+### -NextGenerationWindowsSecurity \<Boolean\>
+
+This parameter is used to enable the Next Generation Windows Security optional add-on to the CIS Benchmark.
+
+These settings are recommended in environments taht can support them.
+
+Required? 		false
+Position? 		2
+Default value 		False
+Accept pipeline input? 	false
+
+## EXAMPLE
+
+```PowerShell
+Test-SecurityOptionsDevices -Level 1
+```
+
+```text
+Number    Name                                                                                                Source                    Pass    
+--------- ------------------                                                                                  ------                    ----    
+2.3.4.1   (L1) Ensure 'Devices: Allowed to format and eject removable media' is set to 'Administrators'       Group Policy Settings     True    
+2.3.4.2   (L1) Ensure 'Devices: Prevent users from installing printer drivers' is set to 'Enabled'            Group Policy Settings     True
+```
