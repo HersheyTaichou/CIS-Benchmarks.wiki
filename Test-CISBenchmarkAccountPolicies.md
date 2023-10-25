@@ -1,4 +1,6 @@
-# 1 Account Policies
+# SYNOPSIS
+
+1 Account Policies
 
 CISBenchmarkAudit\1AccountPolicies\1AccountPolicies.ps1
 
@@ -29,8 +31,8 @@ Test-CISBenchmarkAccountPolicies -Level 1
 ```
 
 ```Text
-RecommendationNumber  RecommendationName                                                   Source                    Result
---------------------  ------------------                                                   ------                    ------
-1.1.1                 Ensure 'Enforce password history' is set to '24 or more password(s)' Group Policy Settings     True
-1.1.1                 Ensure 'Enforce password history' is set to '24 or more password(s)' Test Fine Grained Pass... True
+Number     Name                                                                 Source                    Pass
+---------- ------------------                                                   ------                    ------
+1.1.1      Ensure 'Enforce password history' is set to '24 or more password(s)' Group Policy Settings     True
+1.1.1      Ensure 'Enforce password history' is set to '24 or more password(s)' Test Fine Grained Pass... True
 ```

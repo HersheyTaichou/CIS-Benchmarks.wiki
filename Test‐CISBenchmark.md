@@ -1,4 +1,5 @@
-# CIS Microsoft Windows Server 2022 Benchmark v2.0.0
+# SYNOPSIS
+CIS Microsoft Windows Server 2022 Benchmark v2.0.0
 
 CISBenchmarkAudit\CISBenchmarkAudit.psm1
 
@@ -29,8 +30,8 @@ Test-CISBenchmark -Level 1
 ```
 
 ```Text
-RecommendationNumber  RecommendationName                                                   Source                    Result
---------------------  ------------------                                                   ------                    ------
-1.1.1                 Ensure 'Enforce password history' is set to '24 or more password(s)' Group Policy Settings     True
-1.1.1                 Ensure 'Enforce password history' is set to '24 or more password(s)' Test Fine Grained Pass... True
+Number     Name                                                                 Source                    Pass
+---------- ------------------                                                   ------                    ------
+1.1.1      Ensure 'Enforce password history' is set to '24 or more password(s)' Group Policy Settings     True
+1.1.1      Ensure 'Enforce password history' is set to '24 or more password(s)' Test Fine Grained Pass... True
 ```
