@@ -19,4 +19,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.3.7.9   (L1) Ensure 'Interactive logon: Smart card removal behavior' is set to 'Lock Workstation' or higher Group Policy Settings     True
 ```
-

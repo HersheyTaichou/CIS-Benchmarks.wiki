@@ -19,4 +19,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.3.10.9  (L1) Configure 'Network access: Remotely accessible registry paths and sub-paths' is configured     Group Policy Settings     True
 ```
-

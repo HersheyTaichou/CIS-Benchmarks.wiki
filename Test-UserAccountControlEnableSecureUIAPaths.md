@@ -19,4 +19,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.3.17.5  (L1) Ensure 'User Account Control: Only elevate UIAccess applications that are installed in secu... Group Policy Settings     True
 ```
-

@@ -19,4 +19,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.45    (L1) Ensure 'Restore files and directories' is set to 'Administrators'                              Group Policy Settings     True
 ```
-

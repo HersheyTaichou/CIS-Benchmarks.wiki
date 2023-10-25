@@ -31,4 +31,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 1.1.5     (L1) Ensure 'Password must meet complexity requirements' is set to 'Enabled'                        Group Policy Settings     True
 ```
-

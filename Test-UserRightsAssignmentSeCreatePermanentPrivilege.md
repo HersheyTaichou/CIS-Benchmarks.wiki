@@ -19,4 +19,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.16    (L1) Ensure 'Create permanent shared objects' is set to 'No One'                                    Group Policy Settings     True
 ```
-

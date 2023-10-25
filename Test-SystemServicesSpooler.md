@@ -20,4 +20,3 @@ Number                Name                                                      
 --------------------  ------------------                                                                                  ------                    ----    
 5.1                   (L1) Ensure 'Print Spooler (Spooler)' is set to 'Disabled' (DC only)                                Group Policy Settings     True
 ```
-

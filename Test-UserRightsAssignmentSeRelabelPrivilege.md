@@ -19,4 +19,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.39    (L1) Ensure 'Modify an object label' is set to 'No One'                                             Group Policy Settings     True
 ```
-

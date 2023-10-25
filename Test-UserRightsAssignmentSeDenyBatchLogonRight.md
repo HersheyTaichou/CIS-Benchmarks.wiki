@@ -19,4 +19,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.22    (L1) Ensure 'Deny log on as a batch job' to include 'Guests'                                        Group Policy Settings     True
 ```
-

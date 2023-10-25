@@ -19,4 +19,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.30    (L1) Ensure 'Generate security audits' is set to 'LOCAL SERVICE, NETWORK SERVICE'                   Group Policy Settings     True
 ```
-

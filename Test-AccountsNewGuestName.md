@@ -19,4 +19,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.3.1.5   (L1) Configure 'Accounts: Rename guest account'                                                     Group Policy Settings     True
 ```
-

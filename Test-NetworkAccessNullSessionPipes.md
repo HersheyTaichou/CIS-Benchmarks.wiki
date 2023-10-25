@@ -13,4 +13,3 @@ Test-NetworkAccessNullSessionPipes [<CommonParameters>]
 ## PARAMETERS
 
 ## EXAMPLE
-

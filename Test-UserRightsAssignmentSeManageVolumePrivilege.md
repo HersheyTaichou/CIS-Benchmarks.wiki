@@ -19,4 +19,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.41    (L1) Ensure 'Perform volume maintenance tasks' is set to 'Administrators'                           Group Policy Settings     True
 ```
-

@@ -19,4 +19,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.12    (L1) Ensure 'Change the time zone' is set to 'Administrators, LOCAL SERVICE'                        Group Policy Settings     True
 ```
-

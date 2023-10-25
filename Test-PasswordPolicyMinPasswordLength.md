@@ -21,4 +21,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 1.1.4     (L1) Ensure 'Minimum password length' is set to '14 or more character(s)'                           Group Policy Settings     True
 ```
-

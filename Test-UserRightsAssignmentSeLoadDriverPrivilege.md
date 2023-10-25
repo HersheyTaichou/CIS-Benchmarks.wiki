@@ -19,4 +19,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.34    (L1) Ensure 'Load and unload device drivers' is set to 'Administrators'                             Group Policy Settings     True
 ```
-

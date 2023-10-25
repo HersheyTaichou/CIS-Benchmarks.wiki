@@ -19,4 +19,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.40    (L1) Ensure 'Modify firmware environment values' is set to 'Administrators'                         Group Policy Settings     True
 ```
-

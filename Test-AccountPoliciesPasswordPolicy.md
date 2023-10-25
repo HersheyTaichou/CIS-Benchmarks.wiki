@@ -20,10 +20,12 @@ The valid options are:
 
 2 = Level 2 of the benchmark. This is intended to provide a higher level of security, at the risk of breaking some functionality. This level requires and includes all the Level 1 benchmarks
 
-Required? 		true
-Position? 		1
-Default value 		0
-Accept pipeline input? 	false
+|  |  |
+| ----- | ----- |
+| Required? | true |
+| Position? | 1 |
+| Default value | 0 |
+| Accept pipeline input? | false |
 
 ### -NextGenerationWindowsSecurity \<Boolean\>
 
@@ -31,10 +33,12 @@ This parameter is used to enable the Next Generation Windows Security optional a
 
 These settings are recommended in environments taht can support them.
 
-Required? 		false
-Position? 		2
-Default value 		False
-Accept pipeline input? 	false
+|  |  |
+| ----- | ----- |
+| Required? | false |
+| Position? | 2 |
+| Default value | False |
+| Accept pipeline input? | false |
 
 ## EXAMPLE
 
@@ -49,4 +53,3 @@ Number    Name                                                                  
 1.1.2     (L1) Ensure 'Maximum password age' is set to '365 or fewer days, but not 0'                         Group Policy Settings     True    
 1.1.3     (L1) Ensure 'Minimum password age' is set to '1 or more day(s)'                                     Group Policy Settings     True
 ```
-

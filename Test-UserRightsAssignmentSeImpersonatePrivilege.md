@@ -20,4 +20,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.31    (L1) Ensure 'Impersonate a client after authentication' is set to 'Administrators, LOCAL SERVICE... Group Policy Settings     True
 ```
-

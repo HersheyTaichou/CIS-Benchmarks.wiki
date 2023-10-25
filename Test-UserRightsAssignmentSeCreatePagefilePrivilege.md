@@ -19,4 +19,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.13    (L1) Ensure 'Create a pagefile' is set to 'Administrators'                                          Group Policy Settings     True
 ```
-

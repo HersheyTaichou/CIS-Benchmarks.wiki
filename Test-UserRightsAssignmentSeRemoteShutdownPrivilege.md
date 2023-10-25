@@ -19,4 +19,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.29    (L1) Ensure 'Force shutdown from a remote system' is set to 'Administrators'                        Group Policy Settings     True
 ```
-

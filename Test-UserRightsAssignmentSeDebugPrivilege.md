@@ -19,4 +19,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.19    (L1) Ensure 'Debug programs' is set to 'Administrators'                                             Group Policy Settings     True
 ```
-

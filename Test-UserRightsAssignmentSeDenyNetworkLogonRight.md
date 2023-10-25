@@ -20,4 +20,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.20    (L1) Ensure 'Deny access to this computer from the network' to include 'Guests' (DC only)           Group Policy Settings     True
 ```
-

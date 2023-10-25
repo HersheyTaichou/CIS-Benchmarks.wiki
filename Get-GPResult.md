@@ -15,10 +15,12 @@ import it as a variable
 
 The full path to the XML file, if it already exists, or where to save the file
 
-Required? 		false
-Position? 		1
-Default value 		"$(get-location)\GPResult.xml"
-Accept pipeline input? 	false
+|  |  |
+| ----- | ----- |
+| Required? | false |
+| Position? | 1 |
+| Default value | "$(get-location)\GPResult.xml" |
+| Accept pipeline input? | false |
 
 ## EXAMPLE
 
@@ -27,6 +29,7 @@ Get-GPResult -Path "$(get-location)\GPResult.xml"
 ```
 
 ```text
-
+xml                             Rsop
+---                             ----
+version="1.0" encoding="utf-16" Rsop
 ```
-

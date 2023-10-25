@@ -19,4 +19,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.46    (L1) Ensure 'Shut down the system' is set to 'Administrators'                                       Group Policy Settings     True
 ```
-

@@ -19,4 +19,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.24    (L1) Ensure 'Deny log on locally' to include 'Guests'                                               Group Policy Settings     True
 ```
-

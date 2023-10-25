@@ -20,4 +20,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.8     (L1) Ensure 'Allow log on through Remote Desktop Services' is set to 'Administrators' (DC only)     Group Policy Settings     True
 ```
-

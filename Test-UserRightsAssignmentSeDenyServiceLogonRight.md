@@ -19,4 +19,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.23    (L1) Ensure 'Deny log on as a service' to include 'Guests'                                          Group Policy Settings     True
 ```
-

@@ -19,4 +19,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.14    (L1) Ensure 'Create a token object' is set to 'No One'                                              Group Policy Settings     True
 ```
-

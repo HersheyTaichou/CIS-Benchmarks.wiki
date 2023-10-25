@@ -19,4 +19,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.47    (L1) Ensure 'Synchronize directory service data' is set to 'No One' (DC only)                       Group Policy Settings     True
 ```
-

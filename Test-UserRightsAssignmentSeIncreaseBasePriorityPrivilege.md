@@ -19,4 +19,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.33    (L1) Ensure 'Increase scheduling priority' is set to 'Administrators, Window Manager\Window Mana... Group Policy Settings     True
 ```
-

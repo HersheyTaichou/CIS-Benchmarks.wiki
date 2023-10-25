@@ -19,4 +19,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.5     (L1) Ensure 'Add workstations to domain' is set to 'Administrators' (DC only)                       Group Policy Settings     True
 ```
-

@@ -20,4 +20,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.25    (L1) Ensure 'Deny log on through Remote Desktop Services' to include 'Guests' (DC only)             Group Policy Settings     True
 ```
-

@@ -19,4 +19,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.10    (L1) Ensure 'Allow log on locally' is set to 'Administrators'                                       Group Policy Settings     True
 ```
-

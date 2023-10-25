@@ -19,4 +19,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.35    (L1) Ensure 'Lock pages in memory' is set to 'No One'                                               Group Policy Settings     True
 ```
-

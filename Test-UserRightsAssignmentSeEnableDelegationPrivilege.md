@@ -20,4 +20,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.27    (L1) Ensure 'Enable computer and user accounts to be trusted for delegation' is set to 'Administ... Group Policy Settings     True
 ```
-

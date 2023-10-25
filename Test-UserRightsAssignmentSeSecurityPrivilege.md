@@ -20,4 +20,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.37    (L1) Ensure 'Manage auditing and security log' is set to 'Administrators' and (when Exchange is ... Group Policy Settings     True
 ```
-

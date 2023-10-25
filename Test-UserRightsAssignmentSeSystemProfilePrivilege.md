@@ -19,4 +19,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.43    (L1) Ensure 'Profile system performance' is set to 'Administrators, NT SERVICE\WdiServiceHost'      Group Policy Settings     True
 ```
-

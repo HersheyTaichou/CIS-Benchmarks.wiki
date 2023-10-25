@@ -19,4 +19,3 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.36    (L2) Ensure 'Log on as a batch job' is set to 'Administrators' (DC Only)                            Group Policy Settings     True
 ```
-
