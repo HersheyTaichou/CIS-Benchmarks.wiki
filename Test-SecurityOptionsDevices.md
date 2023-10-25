@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-SecurityOptionsDevices
+
+## SYNOPSIS
 
 2.3.4 Devices
 
@@ -46,3 +48,4 @@ Number    Name                                                                  
 2.3.4.1   (L1) Ensure 'Devices: Allowed to format and eject removable media' is set to 'Administrators'       Group Policy Settings     True    
 2.3.4.2   (L1) Ensure 'Devices: Prevent users from installing printer drivers' is set to 'Enabled'            Group Policy Settings     True
 ```
+

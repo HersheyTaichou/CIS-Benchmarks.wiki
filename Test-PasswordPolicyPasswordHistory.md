@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-PasswordPolicyPasswordHistory
+
+## SYNOPSIS
 
 1.1.1 (L1) Ensure 'Enforce password history' is set to '24 or more password(s)'
 
@@ -20,3 +22,4 @@ Number    Name                                                                  
 1.1.1     (L1) Ensure 'Enforce password history' is set to '24 or more password(s)'                           Group Policy Settings     True    
 1.1.1     (L1) Ensure 'Enforce password history' is set to '24 or more password(s)'                           Test Policy Fine Grain... True
 ```
+

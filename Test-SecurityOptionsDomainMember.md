@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-SecurityOptionsDomainMember
+
+## SYNOPSIS
 
 2.3.6 Domain Member
 
@@ -47,3 +49,4 @@ Number    Name                                                                  
 2.3.6.2   (L1) Ensure 'Domain member: Digitally encrypt secure channel data (when possible)' is set to 'En... Group Policy Settings     True    
 2.3.6.3   (L1) Ensure 'Domain member: Digitally sign secure channel data (when possible)' is set to 'Enabled' Group Policy Settings     True
 ```
+

@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-MicrosoftNetworkClientRequireSecuritySignature
+
+## SYNOPSIS
 
 2.3.8.1 (L1) Ensure 'Microsoft network client: Digitally sign communications (always)' is set to 'Enabled'
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.3.8.1   (L1) Ensure 'Microsoft network client: Digitally sign communications (always)' is set to 'Enabled'  Group Policy Settings     True
 ```
+

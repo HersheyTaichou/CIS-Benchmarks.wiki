@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-AccountLockoutPolicyLockoutThreshold
+
+## SYNOPSIS
 
 1.2.2 (L1) Ensure 'Account lockout threshold' is set to '5 or fewer invalid logon attempt(s), but not 0'
 
@@ -19,3 +21,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 1.2.2     (L1) Ensure 'Account lockout threshold' is set to '5 or fewer invalid logon attempt(s), but not 0'  Group Policy Settings     True
 ```
+

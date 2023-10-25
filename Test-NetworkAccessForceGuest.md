@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-NetworkAccessForceGuest
+
+## SYNOPSIS
 
 2.3.10.13 (L1) Ensure 'Network access: Sharing and security model for local accounts' is set to 'Classic - local users authenticate as themselves'
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.3.10.13 (L1) Ensure 'Network access: Sharing and security model for local accounts' is set to 'Classic -... Group Policy Settings     True
 ```
+

@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-PasswordPolicyMaxPasswordAge
+
+## SYNOPSIS
 
 1.1.2 (L1) Ensure 'Maximum password age' is set to '365 or fewer days, but not 0'
 
@@ -19,3 +21,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 1.1.2     (L1) Ensure 'Maximum password age' is set to '365 or fewer days, but not 0'                         Group Policy Settings     True
 ```
+

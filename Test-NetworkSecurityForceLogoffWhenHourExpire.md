@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-NetworkSecurityForceLogoffWhenHourExpire
+
+## SYNOPSIS
 
 2.3.11.6 (L1) Ensure 'Network security: Force logoff when logon hours expire' is set to 'Enabled'
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.3.11.6  (L1) Ensure 'Network security: Force logoff when logon hours expire' is set to 'Enabled'            Group Policy Settings     True
 ```
+

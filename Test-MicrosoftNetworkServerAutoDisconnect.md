@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-MicrosoftNetworkServerAutoDisconnect
+
+## SYNOPSIS
 
 2.3.9.1 (L1) Ensure 'Microsoft network server: Amount of idle time required before suspending session' is set to '15 or fewer minute(s)'
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.3.9.1   (L1) Ensure 'Microsoft network server: Amount of idle time required before suspending session' i... Group Policy Settings     True
 ```
+

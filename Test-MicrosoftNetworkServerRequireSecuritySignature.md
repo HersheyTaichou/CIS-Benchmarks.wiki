@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-MicrosoftNetworkServerRequireSecuritySignature
+
+## SYNOPSIS
 
 2.3.9.2 (L1) Ensure 'Microsoft network server: Digitally sign communications (always)' is set to 'Enabled'
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.3.9.2   (L1) Ensure 'Microsoft network server: Digitally sign communications (always)' is set to 'Enabled'  Group Policy Settings     True
 ```
+

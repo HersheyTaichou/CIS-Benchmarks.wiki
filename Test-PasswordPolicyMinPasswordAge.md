@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-PasswordPolicyMinPasswordAge
+
+## SYNOPSIS
 
 1.1.3 (L1) Ensure 'Minimum password age' is set to '1 or more day(s)'
 
@@ -19,3 +21,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 1.1.3     (L1) Ensure 'Minimum password age' is set to '1 or more day(s)'                                     Group Policy Settings     True
 ```
+

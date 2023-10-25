@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-NetworkAccessEveryoneIncludesAnonymous
+
+## SYNOPSIS
 
 2.3.10.5 (L1) Ensure 'Network access: Let Everyone permissions apply to anonymous users' is set to 'Disabled'
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.3.10.5  (L1) Ensure 'Network access: Let Everyone permissions apply to anonymous users' is set to 'Disab... Group Policy Settings     True
 ```
+

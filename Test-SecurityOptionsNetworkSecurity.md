@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-SecurityOptionsNetworkSecurity
+
+## SYNOPSIS
 
 2.3.11 Network Security
 
@@ -47,3 +49,4 @@ Number    Name                                                                  
 2.3.11.2  (L1) Ensure 'Network security: Allow LocalSystem NULL session fallback' is set to 'Disabled'        Group Policy Settings     True    
 2.3.11.3  (L1) Ensure 'Network Security: Allow PKU2U authentication requests to this computer to use onlin... Group Policy Settings     True
 ```
+

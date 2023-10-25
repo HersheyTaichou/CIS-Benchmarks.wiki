@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-UserRightsAssignmentSeTakeOwnershipPrivilege
+
+## SYNOPSIS
 
 2.2.48 Ensure 'Take ownership of files or other objects' is set to 'Administrators'
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.48    (L1) Ensure 'Take ownership of files or other objects' is set to 'Administrators'                   Group Policy Settings     True
 ```
+

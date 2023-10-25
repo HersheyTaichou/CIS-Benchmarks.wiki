@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-AccountsNewAdministratorName
+
+## SYNOPSIS
 
 2.3.1.4 (L1) Configure 'Accounts: Rename administrator account'
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.3.1.4   (L1) Configure 'Accounts: Rename administrator account'                                             Group Policy Settings     True
 ```
+

@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-SecurityOptionsSystemObjects
+
+## SYNOPSIS
 
 2.3.15 System Objects
 
@@ -46,3 +48,4 @@ Number    Name                                                                  
 2.3.15.1  (L1) Ensure 'System objects: Require case insensitivity for non-Windows subsystems' is set to 'E... Group Policy Settings     True    
 2.3.15.2  (L1) Ensure 'System objects: Strengthen default permissions of internal system objects (e.g. Sym... Group Policy Settings     True
 ```
+

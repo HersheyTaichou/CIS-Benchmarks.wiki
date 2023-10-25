@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-UserRightsAssignmentSeCreateGlobalPrivilege
+
+## SYNOPSIS
 
 2.2.15 Ensure 'Create global objects' is set to 'Administrators, LOCAL SERVICE, NETWORK SERVICE, SERVICE'
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.15    (L1) Ensure 'Create global objects' is set to 'Administrators, LOCAL SERVICE, NETWORK SERVICE, S... Group Policy Settings     True
 ```
+

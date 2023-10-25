@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-UserRightsAssignmentSeNetworkLogonRight
+
+## SYNOPSIS
 
 2.2.2 Ensure 'Access this computer from the network' is set to 'Administrators, Authenticated Users, ENTERPRISE DOMAIN CONTROLLERS' (DC only)
 2.2.3 Ensure 'Access this computer from the network' is set to 'Administrators, Authenticated Users' (MS only)
@@ -18,3 +20,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.2     (L1) Ensure 'Access this computer from the network' is set to 'Administrators, Authenticated Use... Group Policy Settings     True
 ```
+

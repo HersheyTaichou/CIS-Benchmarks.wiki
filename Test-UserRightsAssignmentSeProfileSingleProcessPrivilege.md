@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-UserRightsAssignmentSeProfileSingleProcessPrivilege
+
+## SYNOPSIS
 
 2.2.42 Ensure 'Profile single process' is set to 'Administrators'
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.42    (L1) Ensure 'Profile single process' is set to 'Administrators'                                     Group Policy Settings     True
 ```
+

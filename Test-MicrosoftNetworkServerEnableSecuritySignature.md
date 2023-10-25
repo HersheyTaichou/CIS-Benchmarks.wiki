@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-MicrosoftNetworkServerEnableSecuritySignature
+
+## SYNOPSIS
 
 2.3.9.3 (L1) Ensure 'Microsoft network server: Digitally sign communications (if client agrees)' is set to 'Enabled'
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.3.9.3   (L1) Ensure 'Microsoft network server: Digitally sign communications (if client agrees)' is set ... Group Policy Settings     True
 ```
+

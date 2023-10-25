@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-InteractiveLogonPasswordExpiryWarning
+
+## SYNOPSIS
 
 2.3.7.7 (L1) Ensure 'Interactive logon: Prompt user to change password before expiration' is set to 'between 5 and 14 days'
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.3.7.7   (L1) Ensure 'Interactive logon: Prompt user to change password before expiration' is set to 'bet... Group Policy Settings     True
 ```
+

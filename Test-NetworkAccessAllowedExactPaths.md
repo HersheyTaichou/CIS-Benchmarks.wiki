@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-NetworkAccessAllowedExactPaths
+
+## SYNOPSIS
 
 2.3.10.8 (L1) Configure 'Network access: Remotely accessible registry paths' is configured
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.3.10.8  (L1) Configure 'Network access: Remotely accessible registry paths' is configured                   Group Policy Settings     True
 ```
+

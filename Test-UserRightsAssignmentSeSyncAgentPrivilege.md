@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-UserRightsAssignmentSeSyncAgentPrivilege
+
+## SYNOPSIS
 
 2.2.47 Ensure 'Synchronize directory service data' is set to 'No One' (DC only)
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.47    (L1) Ensure 'Synchronize directory service data' is set to 'No One' (DC only)                       Group Policy Settings     True
 ```
+

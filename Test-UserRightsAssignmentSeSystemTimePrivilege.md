@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-UserRightsAssignmentSeSystemTimePrivilege
+
+## SYNOPSIS
 
 2.2.11 Ensure 'Change the system time' is set to 'Administrators, LOCAL SERVICE'
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.11    (L1) Ensure 'Change the system time' is set to 'Administrators, LOCAL SERVICE'                      Group Policy Settings     True
 ```
+

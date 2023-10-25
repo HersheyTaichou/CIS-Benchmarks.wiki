@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-CISBenchmark
+
+## SYNOPSIS
 
 CIS Microsoft Windows Server 2022 Benchmark v2.0.0
 
@@ -46,3 +48,4 @@ Number    Name                                                                  
 1.1.1     (L1) Ensure 'Enforce password history' is set to '24 or more password(s)'                           Group Policy Settings     True    
 1.1.1     (L1) Ensure 'Enforce password history' is set to '24 or more password(s)'                           Test Policy Fine Grain... True
 ```
+

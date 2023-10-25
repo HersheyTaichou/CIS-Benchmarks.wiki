@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-AccountLockoutPolicyAdminLockout
+
+## SYNOPSIS
 
 1.2.3 (L1) Ensure 'Allow Administrator account lockout' is set to 'Enabled'
 
@@ -19,3 +21,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 1.2.3     (L1) Ensure 'Allow Administrator account lockout' is set to 'Enabled'                               Group Policy Settings     True
 ```
+

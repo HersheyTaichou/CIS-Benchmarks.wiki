@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-NetworkAccessDisableDomainCreds
+
+## SYNOPSIS
 
 2.3.10.4 (L2) Ensure 'Network access: Do not allow storage of passwords and credentials for network authentication' is set to 'Enabled'
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.3.10.4  (L2) Ensure 'Network access: Do not allow storage of passwords and credentials for network authe... Group Policy Settings     True
 ```
+

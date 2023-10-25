@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-AccountLockoutPolicyLockoutDuration
+
+## SYNOPSIS
 
 1.2.1 (L1) Ensure 'Account lockout duration' is set to '15 or more minute(s)'
 
@@ -19,3 +21,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 1.2.1     (L1) Ensure 'Account lockout duration' is set to '15 or more minute(s)'                             Group Policy Settings     True
 ```
+

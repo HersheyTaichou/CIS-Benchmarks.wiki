@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-CISBenchmarkAccountPolicies
+
+## SYNOPSIS
 
 1 Account Policies
 
@@ -47,3 +49,4 @@ Number    Name                                                                  
 1.1.2     (L1) Ensure 'Maximum password age' is set to '365 or fewer days, but not 0'                         Group Policy Settings     True    
 1.1.3     (L1) Ensure 'Minimum password age' is set to '1 or more day(s)'                                     Group Policy Settings     True
 ```
+

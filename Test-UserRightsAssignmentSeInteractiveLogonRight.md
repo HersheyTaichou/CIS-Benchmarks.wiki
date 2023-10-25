@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-UserRightsAssignmentSeInteractiveLogonRight
+
+## SYNOPSIS
 
 2.2.7 Ensure 'Allow log on locally' is set to 'Administrators'
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.7     (L1) Ensure 'Allow log on locally' is set to 'Administrators'                                       Group Policy Settings     True
 ```
+

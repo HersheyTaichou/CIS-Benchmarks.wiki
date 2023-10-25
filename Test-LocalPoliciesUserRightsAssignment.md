@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-LocalPoliciesUserRightsAssignment
+
+## SYNOPSIS
 
 2.2 User Rights Assignment
 
@@ -47,3 +49,4 @@ Number    Name                                                                  
 2.2.2     (L1) Ensure 'Access this computer from the network' is set to 'Administrators, Authenticated Use... Group Policy Settings     True    
 2.2.4     (L1) Ensure 'Act as part of the operating system' is set to 'No One'                                Group Policy Settings     True
 ```
+

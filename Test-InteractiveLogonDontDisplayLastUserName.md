@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-InteractiveLogonDontDisplayLastUserName
+
+## SYNOPSIS
 
 2.3.7.2 (L1) Ensure 'Interactive logon: Don't display last signed-in' is set to 'Enabled'
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.3.7.2   (L1) Ensure 'Interactive logon: Don't display last signed-in' is set to 'Enabled'                   Group Policy Settings     True
 ```
+

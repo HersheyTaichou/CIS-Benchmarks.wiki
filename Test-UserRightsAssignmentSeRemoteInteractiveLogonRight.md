@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-UserRightsAssignmentSeRemoteInteractiveLogonRight
+
+## SYNOPSIS
 
 2.2.8 Ensure 'Allow log on through Remote Desktop Services' is set to 'Administrators' (DC only)
 2.2.9 Ensure 'Allow log on through Remote Desktop Services' is set to 'Administrators, Remote Desktop Users' (MS only)
@@ -18,3 +20,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.8     (L1) Ensure 'Allow log on through Remote Desktop Services' is set to 'Administrators' (DC only)     Group Policy Settings     True
 ```
+

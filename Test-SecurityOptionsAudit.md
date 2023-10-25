@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-SecurityOptionsAudit
+
+## SYNOPSIS
 
 2.3.2 Audit
 
@@ -46,3 +48,4 @@ Number    Name                                                                  
 2.3.2.1   (L1) Ensure 'Audit: Force audit policy subcategory settings (Windows Vista or later) to override... Group Policy Settings     True    
 2.3.2.2   (L1) Ensure 'Audit: Shut down system immediately if unable to log security audits' is set to 'Di... Group Policy Settings     True
 ```
+

@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-MicrosoftNetworkClientEnablePlainTextPassword
+
+## SYNOPSIS
 
 2.3.8.3 (L1) Ensure 'Microsoft network client: Send unencrypted password to third-party SMB servers' is set to 'Disabled'
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.3.8.3   (L1) Ensure 'Microsoft network client: Send unencrypted password to third-party SMB servers' is ... Group Policy Settings     True
 ```
+

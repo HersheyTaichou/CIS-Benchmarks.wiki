@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Get-GPResult
+
+## SYNOPSIS
 
 Get and return the current GP Settings
 
@@ -27,3 +29,4 @@ Get-GPResult -Path "$(get-location)\GPResult.xml"
 ```text
 
 ```
+

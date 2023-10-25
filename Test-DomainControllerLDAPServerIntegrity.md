@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-DomainControllerLDAPServerIntegrity
+
+## SYNOPSIS
 
 2.3.5.4 (L1) Ensure 'Domain controller: LDAP server signing requirements' is set to 'Require signing' (DC only)
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.3.5.4   (L1) Ensure 'Domain controller: LDAP server signing requirements' is set to 'Require signing' (D... Group Policy Settings     True
 ```
+

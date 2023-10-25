@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-UserAccountControlEnableInstallerDetection
+
+## SYNOPSIS
 
 2.3.17.4 (L1) Ensure 'User Account Control: Detect application installations and prompt for elevation' is set to 'Enabled'
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.3.17.4  (L1) Ensure 'User Account Control: Detect application installations and prompt for elevation' is... Group Policy Settings     True
 ```
+

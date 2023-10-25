@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-AccountLockoutPolicyResetLockoutCount
+
+## SYNOPSIS
 
 1.2.4 (L1) Ensure 'Reset account lockout counter after' is set to '15 or more minute(s)'
 
@@ -19,3 +21,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 1.2.4     (L1) Ensure 'Reset account lockout counter after' is set to '15 or more minute(s)'                  Group Policy Settings     True
 ```
+

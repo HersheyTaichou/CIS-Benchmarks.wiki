@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-NetworkAccessLSAAnonymousNameLookup
+
+## SYNOPSIS
 
 2.3.10.1 (L1) Ensure 'Network access: Allow anonymous SID/Name translation' is set to 'Disabled'
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.3.10.1  (L1) Ensure 'Network access: Allow anonymous SID/Name translation' is set to 'Disabled'             Group Policy Settings     True
 ```
+

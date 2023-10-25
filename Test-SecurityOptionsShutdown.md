@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-SecurityOptionsShutdown
+
+## SYNOPSIS
 
 2.3.13 Shutdown
 
@@ -45,3 +47,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.3.13.1  (L1) Ensure 'Shutdown: Allow system to be shut down without having to log on' is set to 'Disabled'  Group Policy Settings     True
 ```
+

@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-UserRightsAssignmentSeTrustedCredManAccessPrivilege
+
+## SYNOPSIS
 
 2.2.1 Ensure 'Access Credential Manager as a trusted caller' is set to 'No One'
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.1     (L1) Ensure 'Access Credential Manager as a trusted caller' is set to 'No One'                      Group Policy Settings     True
 ```
+

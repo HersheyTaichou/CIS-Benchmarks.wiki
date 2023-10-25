@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-UserRightsAssignmentSeImpersonatePrivilege
+
+## SYNOPSIS
 
 2.2.31 Ensure 'Impersonate a client after authentication' is set to 'Administrators, LOCAL SERVICE, NETWORK SERVICE, SERVICE' (DC only)
 2.2.32 Ensure 'Impersonate a client after authentication' is set to 'Administrators, LOCAL SERVICE, NETWORK SERVICE, SERVICE' and (when the Web Server (IIS) Role with Web Services Role Service is installed) 'IIS_IUSRS' (MS only)
@@ -18,3 +20,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.31    (L1) Ensure 'Impersonate a client after authentication' is set to 'Administrators, LOCAL SERVICE... Group Policy Settings     True
 ```
+

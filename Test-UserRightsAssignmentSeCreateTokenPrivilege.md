@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-UserRightsAssignmentSeCreateTokenPrivilege
+
+## SYNOPSIS
 
 2.2.14 Ensure 'Create a token object' is set to 'No One'
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.14    (L1) Ensure 'Create a token object' is set to 'No One'                                              Group Policy Settings     True
 ```
+

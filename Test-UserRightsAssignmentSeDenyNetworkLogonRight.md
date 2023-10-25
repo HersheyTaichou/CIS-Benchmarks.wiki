@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-UserRightsAssignmentSeDenyNetworkLogonRight
+
+## SYNOPSIS
 
 2.2.20 Ensure 'Deny access to this computer from the network' to include 'Guests' (DC only)
 2.2.21 Ensure 'Deny access to this computer from the network' to include 'Guests, Local account and member of Administrators group' (MS only)
@@ -18,3 +20,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.20    (L1) Ensure 'Deny access to this computer from the network' to include 'Guests' (DC only)           Group Policy Settings     True
 ```
+

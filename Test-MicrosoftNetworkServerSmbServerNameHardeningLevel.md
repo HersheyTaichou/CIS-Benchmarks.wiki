@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-MicrosoftNetworkServerSmbServerNameHardeningLevel
+
+## SYNOPSIS
 
 2.3.9.5 (L1) Ensure 'Microsoft network server: Server SPN target name validation level' is set to 'Accept if provided by client' or higher (MS only)
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.3.9.5   (L1) Ensure 'Microsoft network server: Server SPN target name validation level' is set to 'Accep... Group Policy Settings     True
 ```
+

@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-DomainControllerRefusePasswordChange
+
+## SYNOPSIS
 
 2.3.5.5 (L1) Ensure 'Domain controller: Refuse machine account password changes' is set to 'Disabled' (DC only)
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.3.5.5   (L1) Ensure 'Domain controller: Refuse machine account password changes' is set to 'Disabled' (D... Group Policy Settings     True
 ```
+

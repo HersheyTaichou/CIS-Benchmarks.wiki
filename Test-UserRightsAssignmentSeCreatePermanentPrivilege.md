@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-UserRightsAssignmentSeCreatePermanentPrivilege
+
+## SYNOPSIS
 
 2.2.16 Ensure 'Create permanent shared objects' is set to 'No One'
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.16    (L1) Ensure 'Create permanent shared objects' is set to 'No One'                                    Group Policy Settings     True
 ```
+

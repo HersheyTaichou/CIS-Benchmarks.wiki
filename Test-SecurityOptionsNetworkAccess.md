@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-SecurityOptionsNetworkAccess
+
+## SYNOPSIS
 
 2.3.10 Network Access
 
@@ -47,3 +49,4 @@ Number    Name                                                                  
 2.3.10.5  (L1) Ensure 'Network access: Let Everyone permissions apply to anonymous users' is set to 'Disab... Group Policy Settings     True    
 2.3.10.6  (L1) Configure 'Network access: Named Pipes that can be accessed anonymously' (DC only)             Group Policy Settings     True
 ```
+

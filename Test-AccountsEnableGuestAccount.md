@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-AccountsEnableGuestAccount
+
+## SYNOPSIS
 
 2.3.1.2 (L1) Ensure 'Accounts: Guest account status' is set to 'Disabled' (MS only)
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.3.1.2   (L1) Ensure 'Accounts: Guest account status' is set to 'Disabled' (MS only)                         Group Policy Settings     True
 ```
+

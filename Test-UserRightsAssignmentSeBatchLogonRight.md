@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-UserRightsAssignmentSeBatchLogonRight
+
+## SYNOPSIS
 
 2.2.36 Ensure 'Log on as a batch job' is set to 'Administrators' (DC Only)
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.36    (L2) Ensure 'Log on as a batch job' is set to 'Administrators' (DC Only)                            Group Policy Settings     True
 ```
+

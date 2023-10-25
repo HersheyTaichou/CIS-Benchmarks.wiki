@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-InteractiveLogonLegalNoticeText
+
+## SYNOPSIS
 
 2.3.7.4 (L1) Configure 'Interactive logon: Message text for users attempting to log on'
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.3.7.4   (L1) Configure 'Interactive logon: Message text for users attempting to log on'                     Group Policy Settings     True
 ```
+

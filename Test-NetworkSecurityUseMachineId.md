@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-NetworkSecurityUseMachineId
+
+## SYNOPSIS
 
 2.3.11.1 (L1) Ensure 'Network security: Allow Local System to use computer identity for NTLM' is set to 'Enabled'
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.3.11.1  (L1) Ensure 'Network security: Allow Local System to use computer identity for NTLM' is set to '... Group Policy Settings     True
 ```
+

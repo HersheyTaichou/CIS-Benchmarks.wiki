@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-SecurityOptionsInteractiveLogin
+
+## SYNOPSIS
 
 2.3.7 Interactive Logon
 
@@ -47,3 +49,4 @@ Number    Name                                                                  
 2.3.7.2   (L1) Ensure 'Interactive logon: Don't display last signed-in' is set to 'Enabled'                   Group Policy Settings     True    
 2.3.7.3   (L1) Ensure 'Interactive logon: Machine inactivity limit' is set to '900 or fewer second(s), but... Group Policy Settings     True
 ```
+

@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-UserAccountControlEnableVirtualization
+
+## SYNOPSIS
 
 2.3.17.8 (L1) Ensure 'User Account Control: Virtualize file and registry write failures to per-user locations' is set to 'Enabled'
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.3.17.8  (L1) Ensure 'User Account Control: Virtualize file and registry write failures to per-user locat... Group Policy Settings     True
 ```
+

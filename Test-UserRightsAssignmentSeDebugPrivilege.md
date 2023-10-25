@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-UserRightsAssignmentSeDebugPrivilege
+
+## SYNOPSIS
 
 2.2.19 Ensure 'Debug programs' is set to 'Administrators'
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.19    (L1) Ensure 'Debug programs' is set to 'Administrators'                                             Group Policy Settings     True
 ```
+

@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-AccountPoliciesAccountLockoutPolicy
+
+## SYNOPSIS
 
 1.2 Account Lockout Policy
 
@@ -47,3 +49,4 @@ Number    Name                                                                  
 1.2.2     (L1) Ensure 'Account lockout threshold' is set to '5 or fewer invalid logon attempt(s), but not 0'  Group Policy Settings     True    
 1.2.3     (L1) Ensure 'Allow Administrator account lockout' is set to 'Enabled'                               Group Policy Settings     True
 ```
+

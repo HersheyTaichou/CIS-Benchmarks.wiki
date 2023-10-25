@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-UserRightsAssignmentSeEnableDelegationPrivilege
+
+## SYNOPSIS
 
 2.2.27 Ensure 'Enable computer and user accounts to be trusted for delegation' is set to 'Administrators' (DC only)
 2.2.28 Ensure 'Enable computer and user accounts to be trusted for delegation' is set to 'No One' (MS only)
@@ -18,3 +20,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.27    (L1) Ensure 'Enable computer and user accounts to be trusted for delegation' is set to 'Administ... Group Policy Settings     True
 ```
+

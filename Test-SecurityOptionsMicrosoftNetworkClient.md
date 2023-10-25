@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-SecurityOptionsMicrosoftNetworkClient
+
+## SYNOPSIS
 
 2.3.8 Microsoft Network Client
 
@@ -47,3 +49,4 @@ Number    Name                                                                  
 2.3.8.2   (L1) Ensure 'Microsoft network client: Digitally sign communications (if server agrees)' is set ... Group Policy Settings     True    
 2.3.8.3   (L1) Ensure 'Microsoft network client: Send unencrypted password to third-party SMB servers' is ... Group Policy Settings     True
 ```
+

@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-UserRightsAssignmentSeCreateSymbolicLinkPrivilege
+
+## SYNOPSIS
 
 2.2.17 Ensure 'Create symbolic links' is set to 'Administrators' (DC only)
 2.2.18 Ensure 'Create symbolic links' is set to 'Administrators, NT VIRTUAL MACHINE\Virtual Machines' (MS only)
@@ -20,3 +22,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.17    (L1) Ensure 'Create symbolic links' is set to 'Administrators' (DC only)                            Group Policy Settings     True
 ```
+

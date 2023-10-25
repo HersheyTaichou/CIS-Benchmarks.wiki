@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-UserRightsAssignmentSeDenyRemoteInteractiveLogonRight
+
+## SYNOPSIS
 
 2.2.25 Ensure 'Deny log on through Remote Desktop Services' to include 'Guests' (DC only)
 2.2.26 Ensure 'Deny log on through Remote Desktop Services' is set to 'Guests, Local account' (MS only)
@@ -18,3 +20,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.25    (L1) Ensure 'Deny log on through Remote Desktop Services' to include 'Guests' (DC only)             Group Policy Settings     True
 ```
+

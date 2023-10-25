@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-UserRightsAssignmentSeBackupPrivilege
+
+## SYNOPSIS
 
 2.2.10 Ensure 'Back up files and directories' is set to 'Administrators'
 
@@ -17,3 +19,4 @@ Number    Name                                                                  
 --------- ------------------                                                                                  ------                    ----    
 2.2.10    (L1) Ensure 'Allow log on locally' is set to 'Administrators'                                       Group Policy Settings     True
 ```
+

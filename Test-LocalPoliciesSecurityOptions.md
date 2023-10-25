@@ -1,4 +1,6 @@
-# SYNOPSIS
+# Test-LocalPoliciesSecurityOptions
+
+## SYNOPSIS
 
 2.3 Security Options
 
@@ -47,3 +49,4 @@ Number    Name                                                                  
 2.3.1.3   (L1) Ensure 'Accounts: Limit local account use of blank passwords to console logon only' is set ... Group Policy Settings     True    
 2.3.1.4   (L1) Configure 'Accounts: Rename administrator account'                                             Group Policy Settings     True
 ```
+
