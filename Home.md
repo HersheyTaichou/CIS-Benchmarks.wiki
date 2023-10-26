@@ -14,7 +14,6 @@ Get-Help Test-CISBenchmark
 
 ### File Name: The name of the command
 
-
 ### SYNOPSIS
 
 The section or benchmark covered
@@ -25,7 +24,7 @@ Under the title, you will find the path to the file with that function.
 
 A brief description of the function.
 
-### PARAMETERS
+### PARAMETER
 
 Any parameters available for that command
 
