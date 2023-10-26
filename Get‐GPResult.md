@@ -24,6 +24,8 @@ The full path to the XML file, if it already exists, or where to save the file
 
 ## EXAMPLE
 
+-------------------------- EXAMPLE 1 --------------------------
+
 ```PowerShell
 Get-GPResult -Path "$(get-location)\GPResult.xml"
 ```
