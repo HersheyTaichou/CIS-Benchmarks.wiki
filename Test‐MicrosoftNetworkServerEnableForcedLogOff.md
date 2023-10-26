@@ -10,7 +10,7 @@ This security setting determines whether to disconnect users who are connected t
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-MicrosoftNetworkServerEnableForcedLogOff

@@ -10,7 +10,7 @@ This policy setting allows users to shut down Windows Vista-based or newer compu
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeRemoteShutdownPrivilege

@@ -10,7 +10,7 @@ This policy setting controls the behavior of the elevation prompt for administra
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserAccountControlConsentPromptBehaviorAdmin

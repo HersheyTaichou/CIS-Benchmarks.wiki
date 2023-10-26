@@ -10,7 +10,7 @@ This user right is useful to kernel-mode components that extend the object names
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeCreatePermanentPrivilege

@@ -10,7 +10,7 @@ This policy setting determines whether Local System services that use Negotiate 
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-NetworkSecurityUseMachineId

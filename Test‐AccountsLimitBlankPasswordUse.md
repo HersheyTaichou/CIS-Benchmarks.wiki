@@ -10,7 +10,7 @@ This policy setting determines whether local accounts that are not password prot
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-AccountsLimitBlankPasswordUse

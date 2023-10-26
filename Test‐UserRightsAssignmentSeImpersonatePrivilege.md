@@ -11,7 +11,7 @@ The policy setting allows programs that run on behalf of a user to impersonate t
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeImpersonatePrivilege

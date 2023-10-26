@@ -10,7 +10,7 @@ This security setting determines which users are prevented from logging on at th
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeDenyInteractiveLogonRight

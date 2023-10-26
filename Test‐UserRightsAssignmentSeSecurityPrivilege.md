@@ -11,7 +11,7 @@ This policy setting determines which users can change the auditing options for f
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeSecurityPrivilege

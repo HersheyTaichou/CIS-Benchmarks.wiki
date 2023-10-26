@@ -10,7 +10,7 @@ This policy setting allows administrators to enable the more precise auditing ca
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-AuditSCENoApplyLegacyAuditPolicy

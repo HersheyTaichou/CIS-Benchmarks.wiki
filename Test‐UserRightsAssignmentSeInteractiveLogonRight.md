@@ -10,7 +10,7 @@ This policy setting determines which users can interactively log on to computers
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeInteractiveLogonRight

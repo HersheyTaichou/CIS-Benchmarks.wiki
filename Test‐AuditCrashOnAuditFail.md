@@ -10,7 +10,7 @@ This policy setting determines whether the system shuts down if it is unable to 
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-AuditCrashOnAuditFail

@@ -10,7 +10,7 @@ This policy setting controls whether application write failures are redirected t
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserAccountControlEnableVirtualization

@@ -10,7 +10,7 @@ When enabled, this policy setting restricts anonymous access to only those share
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-NetworkAccessRestrictNullSessAccess

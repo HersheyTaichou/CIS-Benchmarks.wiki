@@ -10,7 +10,7 @@ This policy setting determines the maximum allowable age for a computer account 
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-DomainMemberMaximumPasswordAge

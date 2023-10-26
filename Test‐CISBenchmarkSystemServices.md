@@ -42,7 +42,7 @@ These settings are recommended in environments taht can support them.
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-CISBenchmarkSystemServices

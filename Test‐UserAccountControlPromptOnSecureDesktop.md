@@ -10,7 +10,7 @@ This policy setting controls whether the elevation request prompt is displayed o
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserAccountControlPromptOnSecureDesktop

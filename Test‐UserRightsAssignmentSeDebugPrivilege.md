@@ -10,7 +10,7 @@ This policy setting determines which user accounts will have the right to attach
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeDebugPrivilege

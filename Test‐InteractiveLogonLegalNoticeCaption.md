@@ -10,7 +10,7 @@ This policy setting specifies the text displayed in the title bar of the window 
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-InteractiveLogonLegalNoticeCaption

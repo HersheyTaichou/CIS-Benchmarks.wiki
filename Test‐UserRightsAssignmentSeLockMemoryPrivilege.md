@@ -10,7 +10,7 @@ This policy setting allows a process to keep data in physical memory, which prev
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeLockMemoryPrivilege

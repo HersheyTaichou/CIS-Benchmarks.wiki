@@ -10,7 +10,7 @@ This policy setting determines who is allowed to format and eject removable NTFS
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-DevicesAllocateDASD

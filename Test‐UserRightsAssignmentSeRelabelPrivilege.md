@@ -10,7 +10,7 @@ This privilege determines which user accounts can modify the integrity label of 
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeRelabelPrivilege

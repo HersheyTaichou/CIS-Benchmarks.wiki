@@ -10,7 +10,7 @@ This policy setting controls the behavior of all User Account Control (UAC) poli
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserAccountControlEnableLUA

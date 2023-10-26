@@ -10,7 +10,7 @@ This policy setting determines whether the Lightweight Directory Access Protocol
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-DomainControllerLDAPServerIntegrity

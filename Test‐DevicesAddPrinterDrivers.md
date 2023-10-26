@@ -10,7 +10,7 @@ For a computer to print to a shared printer, the driver for that shared printer 
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-DevicesAddPrinterDrivers

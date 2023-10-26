@@ -10,7 +10,7 @@ This policy setting determines which users can bypass file, directory, registry,
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeRestorePrivilege

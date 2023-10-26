@@ -10,7 +10,7 @@ This policy setting determines whether case insensitivity is enforced for all su
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-SystemObjectsObCaseInsensitive

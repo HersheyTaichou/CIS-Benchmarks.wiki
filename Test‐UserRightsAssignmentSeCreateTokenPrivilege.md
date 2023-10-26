@@ -10,7 +10,7 @@ This policy setting allows a process to create an access token, which may provid
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeCreateTokenPrivilege

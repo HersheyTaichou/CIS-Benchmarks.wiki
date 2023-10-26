@@ -10,7 +10,7 @@ This policy setting determines whether an anonymous user can request security id
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-NetworkAccessLSAAnonymousNameLookup

@@ -10,7 +10,7 @@ This policy setting determines whether to disconnect users who are connected to 
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-NetworkSecurityForceLogoffWhenHourExpire

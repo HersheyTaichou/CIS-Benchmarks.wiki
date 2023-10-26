@@ -10,7 +10,7 @@ This policy setting allows you to restrict remote RPC connections to SAM.
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-NetworkAccessRestrictRemoteSAM

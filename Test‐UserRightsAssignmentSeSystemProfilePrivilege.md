@@ -10,7 +10,7 @@ This policy setting allows users to use tools to view the performance of differe
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeSystemProfilePrivilege

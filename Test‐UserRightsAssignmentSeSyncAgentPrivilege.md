@@ -10,7 +10,7 @@ This security setting determines which users and groups have the authority to sy
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeSyncAgentPrivilege

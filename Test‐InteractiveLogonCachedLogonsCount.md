@@ -10,7 +10,7 @@ This policy setting determines whether a user can log on to a Windows domain usi
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-InteractiveLogonCachedLogonsCount

@@ -10,7 +10,7 @@ This policy setting determines whether a domain member should attempt to negotia
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-DomainMemberSealSecureChannel

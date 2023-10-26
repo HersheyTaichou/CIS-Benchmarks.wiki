@@ -10,7 +10,7 @@ The built-in local administrator account is a well-known account name that attac
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-AccountsNewAdministratorName

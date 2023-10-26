@@ -10,7 +10,7 @@ This policy setting determines what happens when the smart card for a logged-on 
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-InteractiveLogonScRemoveOption

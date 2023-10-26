@@ -10,7 +10,7 @@ This policy setting determines whether the SMB server will negotiate SMB packet 
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-MicrosoftNetworkServerEnableSecuritySignature

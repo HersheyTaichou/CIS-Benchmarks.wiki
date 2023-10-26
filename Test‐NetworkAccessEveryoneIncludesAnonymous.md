@@ -10,7 +10,7 @@ This policy setting determines what additional permissions are assigned for anon
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-NetworkAccessEveryoneIncludesAnonymous

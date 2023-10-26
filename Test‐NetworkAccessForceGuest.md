@@ -10,7 +10,7 @@ This policy setting determines how network logons that use local accounts are au
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-NetworkAccessForceGuest

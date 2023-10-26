@@ -10,7 +10,7 @@ This setting determines whether the LDAP server (Domain Controller) enforces val
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-DomainControllerLdapEnforceChannelBinding

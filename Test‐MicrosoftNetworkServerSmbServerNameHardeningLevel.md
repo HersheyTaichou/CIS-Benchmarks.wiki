@@ -10,7 +10,7 @@ This policy setting controls the level of validation a computer with shared fold
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-MicrosoftNetworkServerSmbServerNameHardeningLevel

@@ -10,7 +10,7 @@ This policy setting determines which accounts will not be able to log on to the 
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeDenyBatchLogonRight

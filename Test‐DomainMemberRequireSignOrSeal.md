@@ -10,7 +10,7 @@ This policy setting determines whether all secure channel traffic that is initia
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-DomainMemberRequireSignOrSeal

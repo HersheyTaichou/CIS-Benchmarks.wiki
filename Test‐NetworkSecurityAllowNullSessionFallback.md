@@ -10,7 +10,7 @@ This policy setting determines whether NTLM is allowed to fall back to a NULL se
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-NetworkSecurityAllowNullSessionFallback

@@ -11,7 +11,7 @@ This policy setting allows other users on the network to connect to the computer
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeNetworkLogonRight

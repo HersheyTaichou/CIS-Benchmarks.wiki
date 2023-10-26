@@ -10,7 +10,7 @@ This security setting is used by Credential Manager during Backup and Restore. N
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeTrustedCredManAccessPrivilege

@@ -10,7 +10,7 @@ This policy setting controls the behavior of Admin Approval Mode for the built-i
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserAccountControlFilterAdministratorToken

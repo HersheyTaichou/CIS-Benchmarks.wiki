@@ -10,7 +10,7 @@ This policy setting determines the strength of the default discretionary access 
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-SystemObjectsProtectionMode

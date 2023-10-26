@@ -10,7 +10,7 @@ When this policy setting is enabled, a secure channel can only be established wi
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-DomainMemberRequireStrongKey

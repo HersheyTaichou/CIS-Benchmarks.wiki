@@ -10,7 +10,7 @@ This policy setting determines whether a domain member can periodically change i
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-DomainMemberDisablePasswordChange

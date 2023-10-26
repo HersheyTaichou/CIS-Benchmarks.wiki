@@ -10,7 +10,7 @@ Logon information is required to unlock a locked computer. For domain accounts, 
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-InteractiveLogonForceUnlockLogon

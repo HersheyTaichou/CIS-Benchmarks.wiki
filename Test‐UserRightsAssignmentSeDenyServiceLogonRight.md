@@ -10,7 +10,7 @@ This security setting determines which service accounts are prevented from regis
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeDenyServiceLogonRight

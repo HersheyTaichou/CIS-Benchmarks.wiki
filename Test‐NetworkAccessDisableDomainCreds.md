@@ -10,7 +10,7 @@ This policy setting determines whether Credential Manager (formerly called Store
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-NetworkAccessDisableDomainCreds

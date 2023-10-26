@@ -10,7 +10,7 @@ This policy setting allows users to take ownership of files, folders, registry k
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeTakeOwnershipPrivilege

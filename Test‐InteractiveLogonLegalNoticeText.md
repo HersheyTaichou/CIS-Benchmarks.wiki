@@ -10,7 +10,7 @@ This policy setting specifies a text message that displays to users when they lo
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-InteractiveLogonLegalNoticeText

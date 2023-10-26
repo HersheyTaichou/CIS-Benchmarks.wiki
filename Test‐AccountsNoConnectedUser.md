@@ -10,7 +10,7 @@ This policy setting prevents users from adding new Microsoft accounts on this co
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-AccountsNoConnectedUser

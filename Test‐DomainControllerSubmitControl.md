@@ -10,7 +10,7 @@ This policy setting determines whether members of the Server Operators group are
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-DomainControllerSubmitControl

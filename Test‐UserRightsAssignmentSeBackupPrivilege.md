@@ -10,7 +10,7 @@ This policy setting allows users to circumvent file and directory permissions to
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeBackupPrivilege

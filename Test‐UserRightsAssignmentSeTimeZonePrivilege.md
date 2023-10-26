@@ -10,7 +10,7 @@ This setting determines which users can change the time zone of the computer. Th
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeTimeZonePrivilege

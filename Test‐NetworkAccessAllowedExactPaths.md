@@ -10,7 +10,7 @@ This policy setting determines which registry paths will be accessible over the 
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-NetworkAccessAllowedExactPaths

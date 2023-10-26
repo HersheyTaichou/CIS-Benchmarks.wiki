@@ -10,7 +10,7 @@ This policy setting determines whether a computer can be shut down when a user i
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-ShutdownShutdownWithoutLogon

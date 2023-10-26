@@ -10,7 +10,7 @@ This policy setting determines how far in advance users are warned that their pa
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-InteractiveLogonPasswordExpiryWarning

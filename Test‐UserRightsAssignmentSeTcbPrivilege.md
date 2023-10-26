@@ -10,7 +10,7 @@ This policy setting allows a process to assume the identity of any user and thus
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeTcbPrivilege

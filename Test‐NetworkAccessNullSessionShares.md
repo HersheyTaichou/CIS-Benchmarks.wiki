@@ -10,7 +10,7 @@ This policy setting determines which network shares can be accessed by anonymous
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-NetworkAccessNullSessionShares

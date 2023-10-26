@@ -10,7 +10,7 @@ This policy setting allows accounts to log on using the task scheduler service. 
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeBatchLogonRight

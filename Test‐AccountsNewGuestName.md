@@ -10,7 +10,7 @@ The built-in local guest account is another well-known name to attackers. It is 
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-AccountsNewGuestName

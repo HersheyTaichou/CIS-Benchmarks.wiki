@@ -10,7 +10,7 @@ This policy setting allows users to dynamically load a new device driver on a sy
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeLoadDriverPrivilege

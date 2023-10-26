@@ -11,7 +11,7 @@ This service spools print jobs and handles interaction with printers.
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-SystemServicesSpooler

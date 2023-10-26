@@ -10,7 +10,7 @@ This policy setting determines whether the Guest account is enabled or disabled.
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-AccountsEnableGuestAccount

@@ -10,7 +10,7 @@ This policy setting determines whether users can increase the base priority clas
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeIncreaseBasePriorityPrivilege

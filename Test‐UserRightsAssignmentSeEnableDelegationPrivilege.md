@@ -11,7 +11,7 @@ This policy setting allows users to change the Trusted for Delegation setting on
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeEnableDelegationPrivilege

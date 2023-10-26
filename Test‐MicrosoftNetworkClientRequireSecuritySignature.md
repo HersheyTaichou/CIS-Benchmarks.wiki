@@ -10,7 +10,7 @@ This policy setting determines whether packet signing is required by the SMB cli
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-MicrosoftNetworkClientRequireSecuritySignature

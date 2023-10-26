@@ -10,7 +10,7 @@ This policy setting determines whether the LAN Manager (LM) hash value for the n
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-NetworkSecurityNoLMHash

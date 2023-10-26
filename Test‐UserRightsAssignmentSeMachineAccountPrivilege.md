@@ -10,7 +10,7 @@ This policy setting specifies which users can add computer workstations to the d
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeMachineAccountPrivilege

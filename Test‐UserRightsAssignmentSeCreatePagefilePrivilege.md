@@ -10,7 +10,7 @@ This policy setting allows users to change the size of the pagefile. By making t
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeCreatePagefilePrivilege

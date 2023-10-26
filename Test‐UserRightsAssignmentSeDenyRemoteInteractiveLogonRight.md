@@ -11,7 +11,7 @@ This policy setting determines whether users can log on as Remote Desktop client
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeDenyRemoteInteractiveLogonRight

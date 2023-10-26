@@ -11,7 +11,7 @@ This policy setting determines which users or groups have the right to log on as
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeRemoteInteractiveLogonRight

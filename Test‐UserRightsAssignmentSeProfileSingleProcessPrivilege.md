@@ -10,7 +10,7 @@ This policy setting determines which users can use tools to monitor the performa
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeProfileSingleProcessPrivilege

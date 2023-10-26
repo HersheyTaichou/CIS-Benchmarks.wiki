@@ -12,7 +12,7 @@ This command will also check any configured Fine Grained Password Policies, to c
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-AccountLockoutPolicyLockoutDuration

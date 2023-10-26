@@ -10,7 +10,7 @@ This policy setting allows a user to adjust the maximum amount of memory that is
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeIncreaseQuotaPrivilege

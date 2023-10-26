@@ -10,7 +10,7 @@ This policy setting determines whether the SMB redirector will send plaintext pa
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-MicrosoftNetworkClientEnablePlainTextPassword

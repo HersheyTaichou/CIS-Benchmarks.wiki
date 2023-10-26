@@ -10,7 +10,7 @@ The Network security: LAN Manager authentication level setting determines which 
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-NetworkSecurityLmCompatibilityLevel

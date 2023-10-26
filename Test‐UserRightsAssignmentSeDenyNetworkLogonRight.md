@@ -11,7 +11,7 @@ This policy setting prohibits users from connecting to a computer from across th
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeDenyNetworkLogonRight

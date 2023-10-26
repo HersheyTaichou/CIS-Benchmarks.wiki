@@ -10,7 +10,7 @@ This policy setting controls whether applications that request to run with a Use
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserAccountControlEnableSecureUIAPaths

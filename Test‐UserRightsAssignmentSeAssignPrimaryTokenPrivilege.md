@@ -10,7 +10,7 @@ This policy setting allows one process or service to start another service or pr
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeAssignPrimaryTokenPrivilege

@@ -10,7 +10,7 @@ This security setting determines whether Domain Controllers will refuse requests
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-DomainControllerRefusePasswordChange

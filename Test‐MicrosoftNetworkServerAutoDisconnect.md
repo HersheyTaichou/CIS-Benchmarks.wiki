@@ -10,7 +10,7 @@ This policy setting allows you to specify the amount of continuous idle time tha
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-MicrosoftNetworkServerAutoDisconnect

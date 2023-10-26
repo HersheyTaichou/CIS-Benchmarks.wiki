@@ -13,7 +13,7 @@ The recommended state for this setting is: Administrators and (when the Hyper-V 
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeCreateSymbolicLinkPrivilege

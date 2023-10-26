@@ -10,7 +10,7 @@ This security setting determines whether the domain controller bypasses secure R
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-DomainControllerVulnerableChannelAllowList

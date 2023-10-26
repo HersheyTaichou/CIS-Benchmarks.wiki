@@ -10,7 +10,7 @@ This policy setting determines which users and groups can change the time and da
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeSystemTimePrivilege

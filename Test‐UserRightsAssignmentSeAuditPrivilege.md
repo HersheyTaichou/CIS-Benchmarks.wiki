@@ -10,7 +10,7 @@ This policy setting determines which users or processes can generate audit recor
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeAuditPrivilege

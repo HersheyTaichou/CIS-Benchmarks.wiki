@@ -10,7 +10,7 @@ This policy setting determines the level of data signing that is requested on be
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-NetworkSecurityLDAPClientIntegrity

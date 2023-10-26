@@ -10,7 +10,7 @@ This policy setting determines whether the SMB client will attempt to negotiate 
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-MicrosoftNetworkClientEnableSecuritySignature

@@ -10,7 +10,7 @@ This policy setting determines whether the account name of the last user to log 
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-InteractiveLogonDontDisplayLastUserName

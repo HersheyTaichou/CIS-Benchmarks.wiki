@@ -10,7 +10,7 @@ This policy setting allows users to manage the system's volume or disk configura
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeManageVolumePrivilege

@@ -10,7 +10,7 @@ This setting determines if online identities are able to authenticate to this co
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-NetworkSecurityAllowOnlineID

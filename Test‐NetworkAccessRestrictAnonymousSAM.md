@@ -10,7 +10,7 @@ This policy setting controls the ability of anonymous users to enumerate the acc
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-NetworkAccessRestrictAnonymousSAM

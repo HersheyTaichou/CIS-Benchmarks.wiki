@@ -10,7 +10,7 @@ This policy setting allows you to set the encryption types that Kerberos is allo
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-NetworkSecuritySupportedEncryptionTypes

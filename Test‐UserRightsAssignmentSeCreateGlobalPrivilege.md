@@ -10,7 +10,7 @@ This policy setting determines whether users can create global objects that are 
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeCreateGlobalPrivilege

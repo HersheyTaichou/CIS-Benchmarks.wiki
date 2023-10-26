@@ -10,7 +10,7 @@ This policy setting determines which behaviors are allowed by clients for applic
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-NetworkSecurityNTLMMinClientSec

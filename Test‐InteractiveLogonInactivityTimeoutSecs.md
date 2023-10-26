@@ -10,7 +10,7 @@ Windows notices inactivity of a logon session, and if the amount of inactive tim
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-InteractiveLogonInactivityTimeoutSecs

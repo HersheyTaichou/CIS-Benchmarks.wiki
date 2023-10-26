@@ -10,7 +10,7 @@ This policy setting determines which users who are logged on locally to the comp
 
 ## EXAMPLE
 
--------------------------- EXAMPLE 1 --------------------------
+### EXAMPLE 1
 
 ```PowerShell
 Test-UserRightsAssignmentSeShutdownPrivilege
